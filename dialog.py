@@ -9,7 +9,7 @@ class LayoutDialog(QDialog):
         super().__init__()
         self.iface = iface
 
-        self.setWindowTitle("Smart Layout Generator")
+        self.setWindowTitle("Auto Layout Generator")
 
         layout = QVBoxLayout()
 
