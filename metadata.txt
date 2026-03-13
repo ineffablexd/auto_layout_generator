@@ -1,0 +1,7 @@
+
+[general]
+name=Smart Layout Generator
+description=Generate styled cartographic layouts with grid, legend box, north arrow and WGS84 coordinates.
+version=2.0
+qgisMinimumVersion=3.0
+author=Ineffable
